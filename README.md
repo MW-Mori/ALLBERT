@@ -250,6 +250,12 @@ Structured logging provides additional capabilities beyond temporary `print()` s
 
 Logging therefore serves as an observability tool for ALLBERT. The goal is not simply to report that an error occurred, but to provide enough information to trace the robot's behavior through its subsystems, isolate where unexpected behavior originated, and reduce the time required to diagnose problems.
 
+**Autonomous Patrol Execution Logs**
+
+![ALLBERT Autonomous Patrol Logs](images/diagnostics/autonomous_patrol_logs.jpg)
+
+*ALLBERT's structured logging system displaying sensor-based decisions, movement commands, and autonomous patrol execution.*
+
 
 
 
