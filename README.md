@@ -134,6 +134,8 @@ The resulting power architecture separates the computing and motor loads while s
 
 ![ALLBERT Motor Battery Pack](images/hardware/20260829_112955.jpg)
 
+![ALLBERT Power Bank](images/hardware/power_bank.jpg)
+
 #### Wiring and Connections
 
 As ALLBERT's electrical system became more complex, I learned that different types of electrical connections did not necessarily require the same type or size of wire. Connections carrying power may need larger conductors because they can carry more current, while GPIO and other control signals carry much smaller currents and can use thinner wiring. I applied this distinction throughout the robot rather than attempting to use one type of wire for every connection.
