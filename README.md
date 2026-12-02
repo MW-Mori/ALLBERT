@@ -114,6 +114,12 @@ ALLBERT uses four TT motors, while the TB6612FNG provides two motor-control chan
 
 This configuration allowed a two-channel motor controller to provide the movement control needed for ALLBERT while keeping the motor-control architecture straightforward and consistent with the robot's physical design.
 
+![ALLBERT TB6612FNG Motor Controller](images/hardware/tb6612fng_motor_driver.jpg)
+
+![ALLBERT Motor Controller Mounted on Perfboard](images/hardware/motor_driver_perfboard.jpg)
+
+![ALLBERT Motor Controller Perfboard Side View](images/hardware/motor_driver_perfboard_side.jpg)
+
 #### Power System
 
 When I began designing ALLBERT's power system, I did not initially know that the motors and control electronics should be powered separately. Through research and development of the motor-control system, I learned that the motors and computing hardware have different electrical requirements and that separating their power supplies would provide a cleaner and more appropriate power architecture.
@@ -125,6 +131,8 @@ The four TT motors receive their power separately through the TB6612FNG motor co
 Separating the power sources did not mean completely separating the two electrical systems. As I developed the design, I learned that the BeagleBone Black and motor controller still needed a common ground. Sharing this ground provides a common electrical reference so that the motor controller can correctly interpret the control signals sent by the BeagleBone Black.
 
 The resulting power architecture separates the computing and motor loads while still allowing both sides of ALLBERT to communicate through a shared electrical reference. It also gives each part of the robot a power source appropriate for its role rather than attempting to operate the entire system from a single supply.
+
+![ALLBERT Motor Battery Pack](images/hardware/20260829_112955.jpg)
 
 #### Wiring and Connections
 
