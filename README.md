@@ -48,10 +48,6 @@ As a result, ALLBERT became a custom combination of hardware that was never orig
 
 ![ALLBERT Standoff Installation](images/hardware/20250911_203242.jpg)
 
-![ALLBERT Standoff Extension](images/hardware/20250911_203509.jpg)
-
-![ALLBERT Multilevel Chassis](images/hardware/20260621_005846.jpg)
-
 
 ### Hardware Decisions
 
@@ -75,6 +71,8 @@ Implementing the terminal blocks also presented another practical challenge. Som
 
 The terminal blocks ultimately made ALLBERT's electrical system cleaner, more organized, and easier to modify. Instead of connections appearing to be placed wherever space was available, each connection had a defined location and purpose. This supported a design approach that I continued throughout the build: keep the system clean, organized, understandable, and easy to readjust when changes are necessary.
 
+![ALLBERT Lower Chassis Assembly](images/hardware/20260618_122258.jpg)
+
 #### Standoffs and Physical Mounting
 
 Once the perfboard became the foundation for ALLBERT's motor-control and electrical assembly, I needed a way to securely mount it to the robot's base while keeping the electronics accessible. The selection of mounting hardware available to me was somewhat limited, so I focused on finding a solution that was practical, reliable, and appropriate for the design.
@@ -84,6 +82,13 @@ I chose plastic standoffs rather than metal ones. In addition to supporting and 
 The standoffs allowed the perfboard to function as more than a board holding individual components. Once mounted, it became a secure physical platform for ALLBERT's electrical system, including the motor controller and its surrounding connections. Raising and securing the assembly also made it easier to access the motor controller, connect and adjust jumper wires, and route wiring without the perfboard moving around during changes.
 
 This approach gave the electrical system a defined location within ALLBERT while keeping it accessible for future adjustments, supporting the same clean, organized, and serviceable design approach used throughout the build.
+
+![ALLBERT Standoff Extension](images/hardware/20250911_203509.jpg)
+
+![ALLBERT Multilevel Chassis](images/hardware/20260621_005846.jpg)
+
+![ALLBERT Upper Chassis Plate](images/hardware/20260620_225453.jpg)
+
 
 #### TB6612FNG Motor Controller
 
@@ -120,6 +125,10 @@ Another priority was keeping portions of ALLBERT's wiring removable. I did not w
 This led me to use jumper wires, headers, connectors, and terminal connections where appropriate. Low-current sensor and control signals could use jumper-style connections between the sensors, BeagleBone Black, and motor-controller control inputs, while shared 3.3V power and ground connections were organized through the screw terminal blocks. Motor output connections from the TB6612FNG were also designed with serviceability in mind so that the motor wiring could be disconnected or changed without unnecessarily rebuilding the surrounding electrical assembly.
 
 The resulting wiring system reflects an important principle behind ALLBERT's design: individual parts of the robot should be replaceable or modifiable without requiring the entire system to be rebuilt. Keeping the electrical system organized and modular allows future versions of ALLBERT to build upon working subsystems rather than always starting from the beginning.
+
+![ALLBERT Chassis Wiring](images/hardware/20260620_215621.jpg)
+
+![ALLBERT Hardware Integration](images/hardware/20260807_120441.jpg)
 
 #### Sensors
 
