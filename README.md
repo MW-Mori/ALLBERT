@@ -234,6 +234,8 @@ Developing the dashboard also introduced another advantage that was not part of 
 
 What began as a desire to control my robot from a webpage therefore developed into a practical human-machine interface that complements ALLBERT's autonomous capabilities while maintaining the modular structure of the rest of the system.
 
+![ALLBERT Web Dashboard](images/dashboard/dashboard_manual_control.jpg)
+
 #### Logging and Diagnostics
 
 As ALLBERT became divided into multiple software layers and subsystems, I wanted a way to understand not only what the robot physically did, but why the software produced that behavior. Observing the robot can reveal that something went wrong, but physical behavior alone does not necessarily identify which part of the system caused it.
