@@ -61,6 +61,11 @@ The transition was not immediate. One of the first approaches I considered invol
 
 Using Perfboard ultimately gave the motor controller a secure physical home, kept the electrical assembly organized, and made it easier to mount to ALLBERT's base. More importantly, it allowed the motor-control assembly to become a permanent part of the robot rather than remaining a temporary prototype.
 
+![ALLBERT Perfboard Connections](images/hardware/20260805_110047.jpg)
+
+![ALLBERT Perfboard Wiring](images/hardware/20260807_120911.jpg)
+
+
 #### Screw Terminal Blocks
 
 As ALLBERT's electrical system grew, I realized that I needed a central location for connections that would be shared across multiple components. There were only so many connection points available directly on the individual boards, and although I understood that certain connections needed to be distributed throughout the robot, I initially could not visualize how to organize that distribution cleanly.
@@ -72,6 +77,13 @@ Implementing the terminal blocks also presented another practical challenge. Som
 The terminal blocks ultimately made ALLBERT's electrical system cleaner, more organized, and easier to modify. Instead of connections appearing to be placed wherever space was available, each connection had a defined location and purpose. This supported a design approach that I continued throughout the build: keep the system clean, organized, understandable, and easy to readjust when changes are necessary.
 
 ![ALLBERT Lower Chassis Assembly](images/hardware/20260618_122258.jpg)
+
+![ALLBERT Terminal Block Integration](images/hardware/20260620_215621.jpg)
+
+![ALLBERT Terminal Block Connections](images/hardware/20260807_120903.jpg)
+
+![ALLBERT Terminal Block Wiring](images/hardware/20260807_120914.jpg)
+
 
 #### Standoffs and Physical Mounting
 
