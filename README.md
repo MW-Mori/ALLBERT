@@ -142,6 +142,8 @@ Physical placement was also important. Each sensor was positioned to maintain a 
 
 This sensor configuration reflects a principle I have followed throughout ALLBERT's development: complexity should serve a purpose. The current sensors provide the information required for the robot's navigation decisions while keeping the hardware and software straightforward and understandable.
 
+![ALLBERT Obstacle Detection Sensors](images/hardware/20251204_172024.jpg)
+
 #### Computing Hardware Integration
 
 One of the early decisions in ALLBERT's development was determining what computer should control the robot. I was interested in both the Raspberry Pi and the BeagleBone Black, but I learned that the BeagleBone Black offered hardware capabilities that made it well suited for embedded control and timing-sensitive interaction with physical hardware.
@@ -153,6 +155,18 @@ This separation reflects the same design philosophy I use when writing software.
 Using two computing platforms therefore allows ALLBERT to operate as a collection of specialized subsystems rather than placing every responsibility on a single computer. It also allows those subsystems to develop independently. Changes to the user-facing or network side of ALLBERT do not necessarily require changes to the hardware-control system, and changes to the physical hardware do not necessarily require redesigning the higher-level interface.
 
 The decision to use both computers ultimately became more than a way to incorporate two platforms I was interested in. It became part of ALLBERT's larger modular architecture, where responsibilities are separated according to purpose and individual subsystems work together to form the complete robotic system.
+
+![ALLBERT Raspberry Pi Case](images/hardware/20260128_142122.jpg)
+
+![ALLBERT Raspberry Pi Heatsinks](images/hardware/20260128_144143.jpg)
+
+![ALLBERT Raspberry Pi](images/hardware/20260128_145257.jpg)
+
+![ALLBERT Computing Hardware Placement](images/hardware/20260622_122956.jpg)
+
+![ALLBERT BeagleBone Black](images/hardware/20260711_201312.jpg)
+
+![ALLBERT BeagleBone Black Wiring](images/hardware/20260807_120907.jpg)
 
 ## Software
 
