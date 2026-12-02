@@ -42,6 +42,17 @@ ALLBERT did not begin as a robot designed entirely from a predetermined parts li
 
 As a result, ALLBERT became a custom combination of hardware that was never originally designed to work together as a single system. Building ALLBERT meant learning how to make these different components work together. Along the way, I had to solve compatibility and mounting problems, learn new methods of wiring and assembly, reconsider earlier decisions when something did not work as expected, and redesign portions of the robot as new challenges appeared. The hardware choices documented below reflect that process and explain not only what I used, but why I chose each solution.
 
+![ALLBERT Motor Installation](images/hardware/20250911_164052.jpg)
+
+![ALLBERT Chassis Assembly](images/hardware/20250911_184337.jpg)
+
+![ALLBERT Standoff Installation](images/hardware/20250911_203242.jpg)
+
+![ALLBERT Standoff Extension](images/hardware/20250911_203509.jpg)
+
+![ALLBERT Multilevel Chassis](images/hardware/20260621_005846.jpg)
+
+
 ### Hardware Decisions
 
 #### Perfboard
