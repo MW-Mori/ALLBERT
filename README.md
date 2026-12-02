@@ -132,7 +132,7 @@ Separating the power sources did not mean completely separating the two electric
 
 The resulting power architecture separates the computing and motor loads while still allowing both sides of ALLBERT to communicate through a shared electrical reference. It also gives each part of the robot a power source appropriate for its role rather than attempting to operate the entire system from a single supply.
 
-![ALLBERT Motor Battery Pack](images/hardware/motor_battery_pack.jpg)
+![ALLBERT Motor Battery Pack](images/hardware/20260829_112955.jpg)
 
 #### Wiring and Connections
 
