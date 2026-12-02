@@ -42,6 +42,13 @@ ALLBERT did not begin as a robot designed entirely from a predetermined parts li
 
 As a result, ALLBERT became a custom combination of hardware that was never originally designed to work together as a single system. Building ALLBERT meant learning how to make these different components work together. Along the way, I had to solve compatibility and mounting problems, learn new methods of wiring and assembly, reconsider earlier decisions when something did not work as expected, and redesign portions of the robot as new challenges appeared. The hardware choices documented below reflect that process and explain not only what I used, but why I chose each solution.
 
+![ALLBERT Motor Installation](images/hardware/20250911_164052.jpg)
+
+![ALLBERT Chassis Assembly](images/hardware/20250911_184337.jpg)
+
+![ALLBERT Standoff Installation](images/hardware/20250911_203242.jpg)
+
+
 ### Hardware Decisions
 
 #### Perfboard
@@ -54,6 +61,11 @@ The transition was not immediate. One of the first approaches I considered invol
 
 Using Perfboard ultimately gave the motor controller a secure physical home, kept the electrical assembly organized, and made it easier to mount to ALLBERT's base. More importantly, it allowed the motor-control assembly to become a permanent part of the robot rather than remaining a temporary prototype.
 
+![ALLBERT Perfboard Connections](images/hardware/20260805_110047.jpg)
+
+![ALLBERT Perfboard Wiring](images/hardware/20260807_120911.jpg)
+
+
 #### Screw Terminal Blocks
 
 As ALLBERT's electrical system grew, I realized that I needed a central location for connections that would be shared across multiple components. There were only so many connection points available directly on the individual boards, and although I understood that certain connections needed to be distributed throughout the robot, I initially could not visualize how to organize that distribution cleanly.
@@ -64,6 +76,15 @@ Implementing the terminal blocks also presented another practical challenge. Som
 
 The terminal blocks ultimately made ALLBERT's electrical system cleaner, more organized, and easier to modify. Instead of connections appearing to be placed wherever space was available, each connection had a defined location and purpose. This supported a design approach that I continued throughout the build: keep the system clean, organized, understandable, and easy to readjust when changes are necessary.
 
+![ALLBERT Lower Chassis Assembly](images/hardware/20260618_122258.jpg)
+
+![ALLBERT Terminal Block Integration](images/hardware/20260620_215621.jpg)
+
+![ALLBERT Terminal Block Connections](images/hardware/20260807_120903.jpg)
+
+![ALLBERT Terminal Block Wiring](images/hardware/20260807_120914.jpg)
+
+
 #### Standoffs and Physical Mounting
 
 Once the perfboard became the foundation for ALLBERT's motor-control and electrical assembly, I needed a way to securely mount it to the robot's base while keeping the electronics accessible. The selection of mounting hardware available to me was somewhat limited, so I focused on finding a solution that was practical, reliable, and appropriate for the design.
@@ -73,6 +94,13 @@ I chose plastic standoffs rather than metal ones. In addition to supporting and 
 The standoffs allowed the perfboard to function as more than a board holding individual components. Once mounted, it became a secure physical platform for ALLBERT's electrical system, including the motor controller and its surrounding connections. Raising and securing the assembly also made it easier to access the motor controller, connect and adjust jumper wires, and route wiring without the perfboard moving around during changes.
 
 This approach gave the electrical system a defined location within ALLBERT while keeping it accessible for future adjustments, supporting the same clean, organized, and serviceable design approach used throughout the build.
+
+![ALLBERT Standoff Extension](images/hardware/20250911_203509.jpg)
+
+![ALLBERT Multilevel Chassis](images/hardware/20260621_005846.jpg)
+
+![ALLBERT Upper Chassis Plate](images/hardware/20260620_225453.jpg)
+
 
 #### TB6612FNG Motor Controller
 
@@ -110,6 +138,10 @@ This led me to use jumper wires, headers, connectors, and terminal connections w
 
 The resulting wiring system reflects an important principle behind ALLBERT's design: individual parts of the robot should be replaceable or modifiable without requiring the entire system to be rebuilt. Keeping the electrical system organized and modular allows future versions of ALLBERT to build upon working subsystems rather than always starting from the beginning.
 
+![ALLBERT Chassis Wiring](images/hardware/20260620_215621.jpg)
+
+![ALLBERT Hardware Integration](images/hardware/20260807_120441.jpg)
+
 #### Sensors
 
 For ALLBERT's obstacle-detection system, I wanted the robot to be able to understand whether movement was possible in each of its four primary directions: front, rear, left, and right. Detecting an obstacle directly in front of the robot would not be enough for autonomous navigation. If the front is blocked, ALLBERT also needs information about the surrounding directions before deciding whether it can turn or back away safely.
@@ -122,6 +154,8 @@ Physical placement was also important. Each sensor was positioned to maintain a 
 
 This sensor configuration reflects a principle I have followed throughout ALLBERT's development: complexity should serve a purpose. The current sensors provide the information required for the robot's navigation decisions while keeping the hardware and software straightforward and understandable.
 
+![ALLBERT Obstacle Detection Sensors](images/hardware/20251204_172024.jpg)
+
 #### Computing Hardware Integration
 
 One of the early decisions in ALLBERT's development was determining what computer should control the robot. I was interested in both the Raspberry Pi and the BeagleBone Black, but I learned that the BeagleBone Black offered hardware capabilities that made it well suited for embedded control and timing-sensitive interaction with physical hardware.
@@ -133,6 +167,18 @@ This separation reflects the same design philosophy I use when writing software.
 Using two computing platforms therefore allows ALLBERT to operate as a collection of specialized subsystems rather than placing every responsibility on a single computer. It also allows those subsystems to develop independently. Changes to the user-facing or network side of ALLBERT do not necessarily require changes to the hardware-control system, and changes to the physical hardware do not necessarily require redesigning the higher-level interface.
 
 The decision to use both computers ultimately became more than a way to incorporate two platforms I was interested in. It became part of ALLBERT's larger modular architecture, where responsibilities are separated according to purpose and individual subsystems work together to form the complete robotic system.
+
+![ALLBERT Raspberry Pi Case](images/hardware/20260128_142122.jpg)
+
+![ALLBERT Raspberry Pi Heatsinks](images/hardware/20260128_144143.jpg)
+
+![ALLBERT Raspberry Pi](images/hardware/20260128_145257.jpg)
+
+![ALLBERT Computing Hardware Placement](images/hardware/20260622_122956.jpg)
+
+![ALLBERT BeagleBone Black](images/hardware/20260711_201312.jpg)
+
+![ALLBERT BeagleBone Black Wiring](images/hardware/20260807_120907.jpg)
 
 ## Software
 
@@ -234,6 +280,8 @@ Developing the dashboard also introduced another advantage that was not part of 
 
 What began as a desire to control my robot from a webpage therefore developed into a practical human-machine interface that complements ALLBERT's autonomous capabilities while maintaining the modular structure of the rest of the system.
 
+![ALLBERT Web Dashboard](images/dashboard/dashboard_manual_control.jpg)
+
 #### Logging and Diagnostics
 
 As ALLBERT became divided into multiple software layers and subsystems, I wanted a way to understand not only what the robot physically did, but why the software produced that behavior. Observing the robot can reveal that something went wrong, but physical behavior alone does not necessarily identify which part of the system caused it.
@@ -247,6 +295,12 @@ I also wanted diagnostic information to identify the subsystem that generated it
 Structured logging provides additional capabilities beyond temporary `print()` statements. Log records can be associated with named loggers and severity levels such as `DEBUG`, `INFO`, `WARNING`, and `ERROR`, allowing diagnostic information to be categorized and filtered according to its purpose. This makes the logging system useful for both observing normal program behavior and investigating failures.
 
 Logging therefore serves as an observability tool for ALLBERT. The goal is not simply to report that an error occurred, but to provide enough information to trace the robot's behavior through its subsystems, isolate where unexpected behavior originated, and reduce the time required to diagnose problems.
+
+**Autonomous Patrol Execution Logs**
+
+![ALLBERT Autonomous Patrol Logs](images/diagnostics/autonomous_patrol_logs.jpg)
+
+*ALLBERT's structured logging system displaying sensor-based decisions, movement commands, and autonomous patrol execution.*
 
 
 
