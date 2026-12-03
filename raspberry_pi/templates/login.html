@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ALLBERT Login</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        .login-container {
+            width: 90%;
+            max-width: 420px;
+
+            background-color: white;
+            padding: 35px;
+
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+
+            text-align: center;
+        }
+
+        .login-container h1 {
+            margin-top: 0;
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            margin-top: 0;
+            margin-bottom: 30px;
+            color: #666;
+        }
+
+        .input-group {
+            text-align: left;
+            margin-bottom: 20px;
+        }
+
+        .input-group label {
+            display: block;
+            margin-bottom: 7px;
+            font-weight: bold;
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 12px;
+
+            border: 1px solid #ccc;
+            border-radius: 7px;
+
+            font-size: 16px;
+        }
+
+        .login-button {
+            width: 100%;
+            padding: 13px;
+
+            border: none;
+            border-radius: 7px;
+
+            font-size: 16px;
+            font-weight: bold;
+
+            cursor: pointer;
+        }
+
+        .login-button:hover {
+            opacity: 0.85;
+        }
+
+        .error-message {
+            margin-top: 20px;
+            color: #b00020;
+            font-weight: bold;
+        }
+
+        .system-label {
+            margin-top: 25px;
+            margin-bottom: 0;
+
+            font-size: 12px;
+            color: #777;
+            letter-spacing: 2px;
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+    <div class="login-container">
+
+        <h1>ALLBERT</h1>
+
+        <p class="subtitle">
+            Robot Control System
+        </p>
+
+
+        <form method="POST">
+
+            <div class="input-group">
+
+                <label for="username">
+                    Username
+                </label>
+
+                <input
+                    type="text"
+                    id="username"
+                    name="username"
+                    required
+                >
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label for="password">
+                    Password
+                </label>
+
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    required
+                >
+
+            </div>
+
+
+            <button
+                class="login-button"
+                type="submit"
+            >
+                LOGIN
+            </button>
+
+        </form>
+
+
+        {% if error %}
+
+            <p class="error-message">
+                {{ error }}
+            </p>
+
+        {% endif %}
+
+
+        <p class="system-label">
+            SYSTEM ACCESS
+        </p>
+
+    </div>
+
+</body>
+
+</html>

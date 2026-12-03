@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+     <meta charset="UTF-8">
+     <title>MannyWorld</title>
+
+      <style>
+
+          body {
+          font-family: Arial, sans-serif;
+          text-align: center;
+          background-color: lightgray;
+          overflow-x: hidden;
+          }
+
+          .control-panel {
+              background-color:white;
+              width: 500px;
+              max-width: 500px;
+              margin: 0 auto;
+              padding: 20px;
+              border-radius: 10px;
+              box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+              boxing-sizing: border-box;
+
+          }
+
+          button {
+              height: 60px;
+              width: 140px;
+              font-size: 16px;
+              font-weight: bold;
+              font-family: Arial, sans-serif;
+              background-color: darkgray;
+              border-radius: 15px;
+              border: none;
+              cursor: pointer;
+
+          }
+
+          button:active {
+          transform: translateY(2px);
+
+          }
+
+         .logout-button {
+              position: absolute;
+              top: 40px;
+              right: 30px;
+              width: 105px;
+
+              padding:14px, 28px;
+              background-color:#d35b5b;
+              color: white;
+
+              text-decoration: None;
+              font-weight: bold;
+              border-radius: 7px;
+
+      }
+
+         .logout-button:hover {
+         opacity: 0.85;
+
+         }
+
+
+         button:hover {
+             background-color: gray;
+
+          }
+
+
+          .movement-grid {
+              display: grid;
+              grid-template-columns: repeat(3, 1fr);
+              gap: 10px;
+              margin-top: 10px;
+
+          }
+
+          input[type="number"] {
+              width: 60px;
+              padding: 5px;
+              border-radius: 8px;
+
+          }
+
+          label {
+          font-weight: Bold;
+          margin-right: 5px;
+
+          }
+
+          .status-message {
+              background-color: white;
+              padding: 10px;
+              width: 500px;
+              margin: 15px auto;
+              border-radius: 10px
+
+          }
+
+          .status-message.error {
+              background-color: lightcoral;
+
+          }
+
+          .status-message.success {
+              background-color: lightgreen;
+
+          }
+
+          .forward {
+              grid-column: 2;
+
+          }
+
+          .left {
+              grid-column: 1;
+              grid-row: 2;
+
+          }
+
+          .stop {
+              grid-column: 2;
+              grid-row: 2;
+              background-color: indianred;
+
+          }
+
+
+          .stop:hover {
+              background-color: firebrick;
+
+          }
+
+          .right {
+              grid-column: 3;
+              grid-row: 2;
+
+          }
+
+          .back {
+              grid-column: 2;
+              grid-row: 3;
+
+          }
+
+          @media (max-width: 600px) {
+
+              button {
+                 width: 90px}
+
+              }
+
+              .movement-grid: {
+                  grid-template-columns: repeat(3, 90px);
+                  gap: 8px;
+                  justify-content: center;
+
+              }
+
+              .control-panel {
+                  padding: 15px;
+
+              }
+
+
+              .control-panel h3 {
+                  margin-top: 5px;
+                  margin-bottom: 10px;
+
+              }
+
+          }
+
+      </style>
+
+  </head>
+
+  <body>
+
+  <a href="{{url_for('logout') }}" class="logout-button">
+      Logout
+  </a>
+
+  <h1>Welcome, {{user}}!</h1>
+    <h2>Hello, and Welcome to MannyWorld's Robotics and such!</h2>
+    {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+            {% for category, message in messages %}
+               <p class="status-message {{category}}">{{message}} </p>
+           {% endfor %}
+        {% endif %}
+    {% endwith %}
+
+  <div class="control-panel">
+      <h3>Movement Controls</h3>
+
+      <form method="POST">
+         <label>Speed:</label>
+         <input type="number" name="speed" value="{{speed}}" min="0" max="80">
+
+          <div class="movement-grid">
+
+              <button class="forward" formaction="/move_forward">Forward</button>
+              <button class="left" formaction="/pivot_turn_left">Left</button>
+              <button class="stop" formaction="/stop">Stop</button>
+              <button class="right" formaction="/pivot_turn_right">Right</button>
+              <button class="back" formaction="/move_backward">Back</button>
+
+
+          </div>
+
+       </form>
+
+  </div>
+
+  <hr>
+
+
+  </body>
+</html>
