@@ -7,6 +7,20 @@ ALLBERT began from my interest in programming and the idea that software can bri
 
 The goal for ALLBERT is to explore how software and hardware work together in a complete robotic system. Rather than relying on a prebuilt robotics framework, I am developing the control system myself, from direct motor and sensor interaction to decision-making and autonomous behavior.
 
+## Project Demonstrations
+
+### Remote Control Demonstration
+
+Demonstrates ALLBERT's web dashboard, directional movement controls, and adjustable motor speed.
+
+[Watch ALLBERT Remote Control Demonstration](https://drive.google.com/file/d/1phj2_3qG5ob2mob14lCAh-AAcfSP9Qmd/view?usp=sharing)
+
+### Autonomous Patrol Demonstration
+
+Demonstrates ALLBERT's autonomous navigation, obstacle detection, and sensor-based movement decisions.
+
+[Watch ALLBERT Autonomous Patrol Demonstration](https://drive.google.com/file/d/16ahz7arKZgMNu8i_W7zhPBn2W8vJzn1a/view?usp=sharing)
+
 ## Project Goals
 
 The primary goal of ALLBERT is to operate autonomously by navigating its environment, detecting obstacles, and making decisions about how to move around them without requiring constant human control.
@@ -133,6 +147,8 @@ Separating the power sources did not mean completely separating the two electric
 The resulting power architecture separates the computing and motor loads while still allowing both sides of ALLBERT to communicate through a shared electrical reference. It also gives each part of the robot a power source appropriate for its role rather than attempting to operate the entire system from a single supply.
 
 ![ALLBERT Motor Battery Pack](images/hardware/20260829_112955.jpg)
+
+![ALLBERT Power Bank](images/hardware/power_bank.jpg)
 
 #### Wiring and Connections
 
