@@ -326,6 +326,28 @@ Logging therefore serves as an observability tool for ALLBERT. The goal is not s
 
 *ALLBERT's structured logging system displaying sensor-based decisions, movement commands, and autonomous patrol execution.*
 
+## Software Dependencies
+
+ALLBERT utilizes several external Python libraries to support hardware control, network communication, web-based interaction, and secure configuration management.
+
+| Library | Platform | Purpose |
+|---|---|---|
+| Flask | Raspberry Pi / BeagleBone Black | Web application, REST API, and inter-device communication |
+| Requests | Raspberry Pi | HTTP communication with the BeagleBone Black |
+| Python-dotenv | Raspberry Pi | Environment variable management and separation of sensitive credentials from source code |
+| Adafruit-BBIO | BeagleBone Black | GPIO -based obstacle sensor monitoring and PWM-based motor control |
+
+ALLBERT also utilizes Python's standard library for system operations, timing, logging, and software control logic.
+
+## Repository Purpose and Security
+
+ALLBERT is a personal robotics engineering project. This repository is provided for educational and professional portfolio demonstration purposes.
+
+Network configuration, authentication credentials, secret keys, and private deployment settings are intentionally excluded.
+
+This repository showcases ALLBERT's hardware integration, software architecture, autonomous navigation, safety mechanisms, and engineering design decisions. It does not provide public access to the physical robot or its control systems.
+
+
 
 
 
